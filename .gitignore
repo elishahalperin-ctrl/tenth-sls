@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Big or regenerated media: finished videos go in GitHub Releases, not git history
+*.mp4
+*.mov
+*.m4v
+launch/.build/
+launch/vo/_tmp/
+
+# iCloud archive (5 GB), kept local
+tenth_media
+
+# Python / tooling
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env

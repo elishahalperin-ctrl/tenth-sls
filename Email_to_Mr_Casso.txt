@@ -1,0 +1,33 @@
+Subject: SLS printer project: budget and parts list ready for ordering
+To: Mr. Casso, [Department Head]
+Attach: SLS_PoC_rev2_Master_Order.xlsx, SLS_rev2.1_galvo_CAD/render_1_overview.png
+
+Dear Mr. Casso and [Department Head name],
+
+I've finished the budget and the full parts list for my SLS (selective laser sintering) 3D printer project, and it's ready to order. The spreadsheet is attached. Every line has the store, a direct product link, the exact specification, the quantity and the price.
+
+WHAT I'M ASKING TO ORDER NOW: THE POWDER BED, ABOUT $187
+This is the core of the machine: the two powder bins, pistons and lift drives. Every price was checked on the store's own page on Nov 25. It's about $37 over the ~$150 I mentioned before, for two reasons. It now includes the parts that connect each bin to the machine, and it includes spares of the small parts, so a mistake or a design change doesn't mean another order. I'm still reusing parts I already own: the motors, lead screws, rods and bearings from a Prusa printer, plus hardware, tools and silicone. I'll cut and drill all the metal plates myself.
+- Zoro, $78.44, free shipping (over $50): two 6061 aluminum plates (1/8 in x 12 x 24 in at $40.75, 1/4 in x 12 x 12 in at $37.69).
+- AliExpress, about $109, free shipping: shaft flanges, silicone gasket sheet, threaded inserts, threaded rod, spring contact pins and sockets, two fiberglass (G10) sheets and one blank circuit board. Each line in the spreadsheet also lists an Amazon backup in case the AliExpress delivery time is too long.
+The bins now connect to the machine through spring-loaded contacts instead of cables: slide a bin in, lift its lever, and the motor, heater and sensor connections are all made. The blank circuit board becomes those contact boards. The fiberglass sheets are the heat-insulating bin bottoms, and at $37 they replace a $57 sheet from the earlier list.
+This lets me build and test the bed (powder sealing, spreading and the bin connections) before any expensive parts are bought.
+
+OPTIONAL NEXT STEP: COOLING TEST KIT, ABOUT $157
+The slowest part of SLS printing is waiting for the hot powder block to cool, often longer than the print itself. I researched pulling air through the powder to cut that time, which is how HP's and EOS's industrial machines do it. The kit (pump, filter, sensors, fittings) is on its own sheet with a test plan and safety rules. It isn't needed for the first build.
+
+FULL PROJECT SCOPE (FOR FUNDRAISING): ABOUT $3,200
+The complete machine comes to about $3,100 in parts plus ~$70 shipping. That covers the frame, heated chamber, laser, electronics, enclosure and safety systems, and again assumes the parts I already own. The biggest single change since the earlier plan is the laser system. Instead of moving the laser around on rails, the laser now stays fixed and a galvanometer scanner (two small, fast mirrors) steers the beam. This is the same approach commercial SLS printers like the Formlabs Fuse use. It's roughly 10 times faster than a moving laser head, and it adds about $500 to the total. The build guide, design document and CAD have all been updated for it.
+
+SAFETY
+The design includes a door interlock that cuts the laser in hardware, an emergency stop that drops all heaters and the laser through a contactor, thermal cutoffs on every heater, laser-safety window and goggles, and grounding and dust precautions for the nylon powder.
+
+DOCUMENTS
+- Parts list and budget: attached (SLS_PoC_rev2_Master_Order.xlsx). The "Bed core (budget)" tab is the order I'm asking for now.
+- Assembly guide: https://claude.ai/artifact/JoGWtNeNsv2RYKrqfd3TSE
+- System design: https://claude.ai/artifact/16DYGYrkCVUZT1s86LcX6S
+
+A render of the new laser scanner module is attached too. I'm happy to walk you through any of it in person. If the bed order is approved, I can start building as soon as the parts arrive.
+
+Thank you,
+Elisha
