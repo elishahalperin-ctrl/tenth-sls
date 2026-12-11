@@ -1,6 +1,6 @@
 # Instagram calendar: tenth studio, Dec 14 2026 – Jan 4 2027
 
-Nothing goes out until you approve it. Approve by number (for example "approve R1–R3, S00–S05").
+**Approved in full on 2026-12-11** (all Reels R1–R8, their captions, and every story frame). Nothing is posted yet: the Instagram connection is blocked until the account clears Instagram's login check.
 
 ## How it's set up for growth
 
