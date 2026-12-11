@@ -67,4 +67,14 @@ The Instagram API can only post plain pictures. Stickers (poll, quiz, question b
 
 ## How posting works
 
-The Instagram API has no built-in scheduler: a post goes live the moment it's published. So for each approved Reel, at its slot I upload the file and publish it with the caption above. That happens either when you say "post R1", or through a timed task you approve once with its schedule. Rebuild the story frames with `python3 make_stories.py`.
+The Instagram API has no built-in scheduler: a post goes live the moment it's published.
+
+So each Reel has its own one-time local task (Claude desktop app → Scheduled), `tenth-ig-r1-teaser` … `tenth-ig-r8-recoater`. Each runs on Sonnet 5.5 at 5:00 pm ET on its date. The Mac has to be awake with the app open; a missed task runs at the next launch.
+
+Each task:
+1. Checks the Instagram connection, and that the Reel isn't already up.
+2. Finds the Reel's copy in Google Drive (`My Drive/tenth studio/instagram-reels/`) and shares it by link.
+3. Publishes it with the approved caption.
+4. Writes a line to `POSTING_LOG.md` in this folder.
+
+Pinning (R2, R3, R6) has to be done in the app; the log line reminds you. Rebuild the story frames with `python3 make_stories.py`.
