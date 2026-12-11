@@ -1,0 +1,209 @@
+1
+00:00:00,350 --> 00:00:04,975
+This is tenth, a desktop selective laser
+sintering printer.
+
+2
+00:00:04,975 --> 00:00:07,640
+Here's how it works, part by part.
+
+3
+00:00:08,490 --> 00:00:12,079
+Machines that do this cost tens of
+thousands of dollars.
+
+4
+00:00:12,079 --> 00:00:16,180
+Tenth is being designed from scratch to
+cost a fraction of that.
+
+5
+00:00:17,030 --> 00:00:19,765
+Here's how selective laser sintering
+works.
+
+6
+00:00:19,765 --> 00:00:20,019
+One:
+
+7
+00:00:20,019 --> 00:00:23,390
+a roller lays down a tenth of a millimetre
+of powder.
+
+8
+00:00:24,240 --> 00:00:24,632
+Two:
+
+9
+00:00:24,632 --> 00:00:30,310
+the laser traces the layer, fusing only
+where the part is.
+
+10
+00:00:31,160 --> 00:00:31,680
+Three:
+
+11
+00:00:31,680 --> 00:00:35,230
+the build piston steps down by one layer.
+
+12
+00:00:36,080 --> 00:00:36,577
+Four:
+
+13
+00:00:36,577 --> 00:00:39,160
+repeat, hundreds of times.
+
+14
+00:00:40,010 --> 00:00:40,399
+Five:
+
+15
+00:00:40,399 --> 00:00:43,512
+dig the finished part out of the powder.
+
+16
+00:00:43,512 --> 00:00:44,990
+No supports needed.
+
+17
+00:00:45,840 --> 00:00:48,950
+Before the laser fires, the powder has to
+be hot.
+
+18
+00:00:49,800 --> 00:00:56,317
+Heater pads on the cartridge walls bring
+it to between a hundred and fifty and a
+hundred and eighty degrees,
+
+19
+00:00:56,317 --> 00:00:58,610
+just under the melting point of nylon.
+
+20
+00:00:59,460 --> 00:01:01,459
+Every heater runs on twenty-four volts,
+
+21
+00:01:01,459 --> 00:01:05,150
+and each cartridge has its own temperature
+sensors and a thermal cutoff.
+
+22
+00:01:06,000 --> 00:01:11,210
+So the laser only adds the last few
+degrees, and the part doesn't curl as it
+cools.
+
+23
+00:01:12,060 --> 00:01:14,202
+There are two powder cartridges.
+
+24
+00:01:14,202 --> 00:01:16,745
+The feed cartridge holds fresh powder.
+
+25
+00:01:16,745 --> 00:01:19,690
+The build cartridge is where the part
+grows.
+
+26
+00:01:20,540 --> 00:01:22,910
+Each one rolls in on rollers.
+
+27
+00:01:22,910 --> 00:01:28,140
+Lift the lever, and a cam raises it five
+millimetres into place.
+
+28
+00:01:28,990 --> 00:01:35,396
+As it rises, copper pads on the cartridge
+press into spring pins on the machine.
+
+29
+00:01:35,396 --> 00:01:39,160
+Heaters, motor and sensors connect in one
+move.
+
+30
+00:01:40,010 --> 00:01:42,874
+No plugs, no cables to undo.
+
+31
+00:01:42,874 --> 00:01:47,580
+Lever down, roll it out, roll the next one
+in.
+
+32
+00:01:48,430 --> 00:01:51,890
+Under each cartridge, one stepper motor
+turns a lead screw.
+
+33
+00:01:52,740 --> 00:01:58,353
+Every layer, the build piston steps down a
+tenth of a millimetre,
+
+34
+00:01:58,353 --> 00:02:02,670
+and the feed piston rises to push up fresh
+powder.
+
+35
+00:02:03,520 --> 00:02:07,610
+The build area is ninety-five millimetres
+square.
+
+36
+00:02:08,460 --> 00:02:11,437
+This is the recoater:
+
+37
+00:02:11,437 --> 00:02:14,840
+one roller on two rails.
+
+38
+00:02:15,690 --> 00:02:21,310
+One pass carries powder from the feed
+cartridge and leaves a layer a tenth of a
+millimetre thick over the build.
+
+39
+00:02:22,160 --> 00:02:25,660
+Then it parks out of the way, and the
+laser draws the next slice.
+
+40
+00:02:26,510 --> 00:02:28,002
+The laser doesn't move.
+
+41
+00:02:28,002 --> 00:02:30,920
+Two mirrors steer the beam across the
+powder.
+
+42
+00:02:31,770 --> 00:02:34,183
+It's being built now, in the open.
+
+43
+00:02:34,183 --> 00:02:35,390
+Follow the build.
+
+44
+00:02:36,240 --> 00:02:37,768
+Rendered from the CAD.
+
+45
+00:02:37,768 --> 00:02:39,990
+The real one is being built now.
+
+46
+00:02:39,990 --> 00:02:41,170
+Follow the build.
+

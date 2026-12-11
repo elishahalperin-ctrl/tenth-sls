@@ -18,7 +18,13 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 TM = os.path.realpath(os.path.join(HERE, "..", "tenth_media"))
 CLIPS = os.path.join(TM, "clips", "bed")
 OUT = os.path.join(HERE, "posts"); TMP = os.path.join(HERE, ".build")
-FF = re.search(r"^FF=(.*)$", open(os.path.join(TM, "blender", "render_bed.sh")).read(), re.M).group(1).strip()
+def _find_ff():
+    """ffmpeg: $TENTH_FFMPEG, then launch/.tools/ffmpeg (a static build), then PATH, then the path render_bed.sh names"""
+    import shutil
+    for c in (os.environ.get("TENTH_FFMPEG"), os.path.join(HERE, ".tools", "ffmpeg"), shutil.which("ffmpeg")):
+        if c and os.path.exists(c): return c
+    return re.search(r"^FF=(.*)$", open(os.path.join(TM, "blender", "render_bed.sh")).read(), re.M).group(1).strip()
+FF = _find_ff()
 FPS = 30
 
 # ---- brand tokens (dark theme) ----

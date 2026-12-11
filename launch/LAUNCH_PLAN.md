@@ -1,5 +1,11 @@
 # Tenth media launch plan
 
+> **Updated 2026-11-28: post from [`ready/`](ready/README.md).** The voiced, platform-by-platform files, captions, hashtags,
+> schedule and specs are in `ready/README.md`, and the bios and profile images are in `ready/BIOS.md`. Those replace sections 2-7
+> below, which describe the first-pass clips in `posts/` (now marked do-not-post: several show the old GX plugs that the
+> 2026-11-25 spring-contact design removed). Sections 1 and 8 still apply.
+
+
 Everything here follows the Tenth design system (`tenth_media/design_system/project/README.md`):
 - **Voice:** calm and specific; lead with a real number; no hype words.
 - **Colour:** dark ground, with laser blue used once per frame.
@@ -14,7 +20,7 @@ Everything here follows the Tenth design system (`tenth_media/design_system/proj
 
 | # | Task | Time | Notes |
 |---|---|---|---|
-| 1 | **Pick one handle and claim it everywhere** | 30 min | Try in order: `tenth.studio`, `tenthstudio`, `buildtenth`, `tenth.sls`. Use the same one on every platform. Claim them all the same day, even the ones you won't post on yet. |
+| 1 | **Pick one handle and claim it everywhere** | 30 min | Name: **tenth studio**. Handle `tenth.studio` (Instagram, TikTok, YouTube), `tenthstudio` where dots are not allowed (X, LinkedIn URL). Not tenth-sls. Claim them all the same day, even the ones you won't post on yet. |
 | 2 | Create the accounts | 1 h | Instagram (switch to a free **Creator** account), TikTok, YouTube channel, X, LinkedIn page (company page "Tenth"). Turn on two-factor login on every one. |
 | 3 | Upload profile art from `profile_art/` | 30 min | Avatar, banners, headers (see section 3). |
 | 4 | Paste the bios (section 4) | 20 min | Add one link: a link-in-bio page (Linktree, Beacons or a one-page site) pointing to YouTube, the newsletter or waitlist, and sponsor contact. |

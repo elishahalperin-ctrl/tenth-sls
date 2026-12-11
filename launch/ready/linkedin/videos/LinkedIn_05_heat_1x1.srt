@@ -1,0 +1,42 @@
+1
+00:00:00,350 --> 00:00:03,460
+Before the laser fires, the powder has to
+be hot.
+
+2
+00:00:04,310 --> 00:00:10,827
+Heater pads on the cartridge walls bring
+it to between a hundred and fifty and a
+hundred and eighty degrees,
+
+3
+00:00:10,827 --> 00:00:13,120
+just under the melting point of nylon.
+
+4
+00:00:13,970 --> 00:00:15,969
+Every heater runs on twenty-four volts,
+
+5
+00:00:15,969 --> 00:00:19,660
+and each cartridge has its own temperature
+sensors and a thermal cutoff.
+
+6
+00:00:20,510 --> 00:00:25,720
+So the laser only adds the last few
+degrees, and the part doesn't curl as it
+cools.
+
+7
+00:00:26,570 --> 00:00:28,098
+Rendered from the CAD.
+
+8
+00:00:28,098 --> 00:00:30,320
+The real one is being built now.
+
+9
+00:00:30,320 --> 00:00:31,500
+Follow the build.
+

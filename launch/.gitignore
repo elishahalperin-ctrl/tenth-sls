@@ -1,0 +1,2 @@
+# The static ffmpeg build the scripts use (make_posts._find_ff); ~80 MB, re-download with: pip install imageio-ffmpeg
+.tools/

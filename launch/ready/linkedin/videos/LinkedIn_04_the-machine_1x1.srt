@@ -1,0 +1,44 @@
+1
+00:00:00,350 --> 00:00:03,050
+This is tenth, a desktop SLS printer.
+
+2
+00:00:03,900 --> 00:00:07,060
+Two powder cartridges sit under the laser:
+
+3
+00:00:07,060 --> 00:00:10,370
+one feeds fresh powder, one holds the
+build.
+
+4
+00:00:11,220 --> 00:00:16,640
+An aluminium frame, heated beds, and one
+laser behind a laser-safe window.
+
+5
+00:00:17,490 --> 00:00:18,982
+The laser doesn't move.
+
+6
+00:00:18,982 --> 00:00:21,900
+Two mirrors steer the beam across the
+powder.
+
+7
+00:00:22,750 --> 00:00:25,730
+Every part of it is being designed and
+built in the open.
+
+8
+00:00:26,580 --> 00:00:28,108
+Rendered from the CAD.
+
+9
+00:00:28,108 --> 00:00:30,330
+The real one is being built now.
+
+10
+00:00:30,330 --> 00:00:31,510
+Follow the build.
+

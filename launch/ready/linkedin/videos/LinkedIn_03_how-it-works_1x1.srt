@@ -1,0 +1,63 @@
+1
+00:00:00,350 --> 00:00:03,085
+Here's how selective laser sintering
+works.
+
+2
+00:00:03,085 --> 00:00:03,339
+One:
+
+3
+00:00:03,339 --> 00:00:06,710
+a roller lays down a tenth of a millimetre
+of powder.
+
+4
+00:00:07,560 --> 00:00:07,952
+Two:
+
+5
+00:00:07,952 --> 00:00:13,630
+the laser traces the layer, fusing only
+where the part is.
+
+6
+00:00:14,480 --> 00:00:14,000
+Three:
+
+7
+00:00:14,000 --> 00:00:18,550
+the build piston steps down by one layer.
+
+8
+00:00:19,400 --> 00:00:19,897
+Four:
+
+9
+00:00:19,897 --> 00:00:22,480
+repeat, hundreds of times.
+
+10
+00:00:23,330 --> 00:00:23,719
+Five:
+
+11
+00:00:23,719 --> 00:00:26,832
+dig the finished part out of the powder.
+
+12
+00:00:26,832 --> 00:00:28,310
+No supports needed.
+
+13
+00:00:29,160 --> 00:00:30,688
+Rendered from the CAD.
+
+14
+00:00:30,688 --> 00:00:32,910
+The real one is being built now.
+
+15
+00:00:32,910 --> 00:00:34,090
+Follow the build.
+

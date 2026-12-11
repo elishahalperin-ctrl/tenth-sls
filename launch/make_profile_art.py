@@ -49,22 +49,34 @@ def banner(W, H, name, tag, safe, k=0.5, cy=0.5, S=None, photo_w=None, zoom=1.0)
     lockup(d, sx0 + (sx1 - sx0) * 0.04, (sy0 + sy1) / 2 - S * 0.45, S)
     im.convert("RGB").save(os.path.join(OUT, name), quality=95)
 
-# avatars: one master, platforms crop it to a circle (keep the mark inside the centre 70 %)
-avatar(1080, "avatar_1080.png"); avatar(400, "avatar_400.png")
-# YouTube banner 2560x1440, safe area for all devices 1546x423 centred
-banner(2560, 1440, "youtube_banner_2560x1440.jpg", "machine_xray", (507, 508, 2053, 931), k=0.55, cy=0.5, S=150, photo_w=1500)
-# X header 1500x500 (avatar overlaps lower-left; keep lockup centre-right of left third... safe band y 60-440)
-banner(1500, 500, "x_header_1500x500.jpg", "machine_door", (420, 60, 1300, 440), k=0.92, cy=0.45, S=110, photo_w=760)
-# LinkedIn page cover 1128x191 and personal banner 1584x396
-banner(1584, 396, "linkedin_banner_1584x396.jpg", "hatch_outline_macro", (440, 40, 1500, 356), k=0.62, cy=0.55, S=100, photo_w=760)
-banner(1128, 191, "linkedin_page_cover_1128x191.jpg", "hatch_outline_macro", (60, 20, 1100, 171), k=0.62, cy=0.55, S=58, photo_w=520)
-# YouTube thumbnail 1280x720 for the reveal trailer
-th = cover(frame("machine_door", 0.85), 1280, 720).convert("RGBA")
-g = Image.new("L", (1280, 720), 0); gd = ImageDraw.Draw(g)
-for y in range(720): gd.line([(0, y), (1280, y)], fill=int(220 * max(0, (y - 380) / 340)))
-sh = Image.new("RGBA", (1280, 720), (*GROUND, 0)); sh.putalpha(g); th = Image.alpha_composite(th, sh); d = ImageDraw.Draw(th)
-fk = font(LABEL, 30); tracked(d, (72, 560), "DESKTOP SLS", fk, (*LASER_TXT, 255), 4)
-d.text((70, 600), "0.1 mm at a time.", font=font(DISPLAY, 76), fill=(*INK, 255))
-mark(d, 1280 - 72 - 80 * 0.9, 72, 0.9)
-th.convert("RGB").save(os.path.join(OUT, "youtube_thumbnail_reveal_1280x720.jpg"), quality=95)
-print("\n".join(sorted(os.listdir(OUT))))
+# ---- 2026-11-28: sources changed. machine_xray / machine_door (door open) show the optics bench and the old base-plate
+# plugs, so banners and thumbnails now use machine_hero (closed machine) and hatch_outline_macro (laser on powder).
+def thumb(name, tag, k, kicker, line, out_dir=OUT):
+    th = cover(frame(tag, k), 1280, 720).convert("RGBA")
+    g = Image.new("L", (1280, 720), 0); gd = ImageDraw.Draw(g)
+    for y in range(720): gd.line([(0, y), (1280, y)], fill=int(225 * max(0, (y - 330) / 390)))
+    sh = Image.new("RGBA", (1280, 720), (*GROUND, 0)); sh.putalpha(g); th = Image.alpha_composite(th, sh); d = ImageDraw.Draw(th)
+    fk = font(LABEL, 30); tracked(d, (72, 548), kicker.upper(), fk, (*LASER_TXT, 255), 4)
+    d.text((70, 590), line, font=font(DISPLAY, 80), fill=(*INK, 255))
+    mark(d, 1280 - 72 - 80 * 0.9, 72, 0.9)
+    th.convert("RGB").save(os.path.join(out_dir, name), quality=92)
+
+def save_avatar(size, path):
+    im = Image.new("RGBA", (size, size), (*GROUND, 255)); d = ImageDraw.Draw(im)
+    s = size / 80 * 0.56; mark(d, (size - 80 * s) / 2, (size - 80 * s) / 2, s)
+    os.makedirs(os.path.dirname(path), exist_ok=True); im.convert("RGB").save(path)
+
+def build(out):
+    global OUT
+    OUT = out; os.makedirs(OUT, exist_ok=True)
+    avatar(1080, "avatar_1080.png"); avatar(400, "avatar_400.png")
+    banner(2560, 1440, "youtube_banner_2560x1440.jpg", "machine_hero", (507, 508, 2053, 931), k=0.35, cy=0.5, S=150, photo_w=1500)
+    banner(1500, 500, "x_header_1500x500.jpg", "hatch_outline_macro", (420, 60, 1300, 440), k=0.62, cy=0.55, S=110, photo_w=760)
+    banner(1584, 396, "linkedin_banner_1584x396.jpg", "hatch_outline_macro", (440, 40, 1500, 356), k=0.62, cy=0.55, S=100, photo_w=760)
+    banner(1128, 191, "linkedin_page_cover_1128x191.jpg", "hatch_outline_macro", (60, 20, 1100, 171), k=0.62, cy=0.55, S=58, photo_w=520)
+    thumb("youtube_thumbnail_reveal_1280x720.jpg", "hatch_outline_macro", 0.62, "desktop sls", "0.1 mm at a time.")
+    thumb("youtube_thumbnail_explainer_1280x720.jpg", "machine_hero", 0.35, "desktop sls · explained", "How tenth works.")
+
+if __name__ == "__main__":
+    build(os.path.join(os.path.dirname(os.path.abspath(__file__)), "profile_art"))
+    print("\n".join(sorted(os.listdir(OUT))))

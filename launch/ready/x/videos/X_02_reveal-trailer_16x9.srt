@@ -1,0 +1,69 @@
+1
+00:00:00,350 --> 00:00:01,442
+This is tenth:
+
+2
+00:00:01,442 --> 00:00:05,340
+a 3D printer that makes parts out of nylon
+powder.
+
+3
+00:00:06,190 --> 00:00:12,310
+A laser traces each layer and fuses the
+powder, a tenth of a millimetre at a time.
+
+4
+00:00:13,160 --> 00:00:18,190
+Then the bed drops, fresh powder is spread
+on top, and it repeats hundreds of times.
+
+5
+00:00:19,040 --> 00:00:22,118
+The powder is kept just under its melting
+point,
+
+6
+00:00:22,118 --> 00:00:26,800
+around a hundred and sixty degrees, so the
+laser only adds a little heat.
+
+7
+00:00:27,650 --> 00:00:31,126
+The loose powder holds the part up, so
+there are no supports.
+
+8
+00:00:31,126 --> 00:00:34,260
+Shapes other printers can't make come out
+in one piece.
+
+9
+00:00:35,110 --> 00:00:38,699
+Machines that do this cost tens of
+thousands of dollars.
+
+10
+00:00:38,699 --> 00:00:42,800
+Tenth is being designed from scratch to
+cost a fraction of that.
+
+11
+00:00:43,650 --> 00:00:46,063
+It's being built now, in the open.
+
+12
+00:00:46,063 --> 00:00:47,270
+Follow the build.
+
+13
+00:00:48,120 --> 00:00:49,648
+Rendered from the CAD.
+
+14
+00:00:49,648 --> 00:00:51,870
+The real one is being built now.
+
+15
+00:00:51,870 --> 00:00:53,050
+Follow the build.
+
