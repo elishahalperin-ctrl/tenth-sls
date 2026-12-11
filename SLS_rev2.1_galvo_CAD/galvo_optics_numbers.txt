@@ -1,7 +1,0 @@
-Working distance (Y mirror to powder): 220 mm
-Lens-to-surface path: centre 250.0 mm, mid-radius 252.6 mm, corner 260.1 mm
-Set focus halfway between centre and corner path (255.0 mm; adjust with the expander): error +/-5.0 mm vs ~+/-4.8 mm depth of focus for a ~300 um spot. Extreme corners run a slightly larger spot; fine for the PoC, dynamic focus is the later fix
-Scan angle at the field corner: 17.0 deg optical = 8.5 deg mechanical (DT-40 class allows ~+/-12 deg)
-Window top 56 mm, plate underside 179 mm above powder
-Scan cone at the window top: 100 mm across the diagonal (window clear opening must exceed this)
-Scan cone at the plate: 31 mm incl. 10 mm beam; plate hole is 60 mm

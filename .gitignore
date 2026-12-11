@@ -17,3 +17,11 @@ __pycache__/
 .venv/
 venv/
 .env
+
+# Kept private, not for publishing (stay on the Mac, untracked)
+Email_to_*.txt
+*.fcpxml
+*.log
+launch/posts/
+SLS_rev2.1_galvo_CAD/
+SLS_PoC_rev2_Master_Order.xlsx
