@@ -13,8 +13,12 @@ Both boards are cut from one 12 x 18 cm single-sided copper-clad FR4 board, 1.6 
   Pad board: score the copper into 36 islands along the SCORE lines (utility knife, 2-3 passes, or a Dremel), check every
   island is isolated with a meter, tin the pads lightly. Each wire comes up through its 1.0 mm hole at the island corner
   and is soldered on top there. The pin lands in the island centre (cross), away from the solder.
-  Pin board: same islands, plus a 1.3 mm hole in every island centre. Push an R75-2W socket through from the copper side,
-  solder it to its island, solder the wire to the same island, push a P75 pin into the socket.
+  Pin board: same islands, plus a 1.35 mm hole in every island centre. Push an R75-2W socket through from the copper side
+  until its collar sits on the copper, solder the collar to its island (that holds it), then solder the wire to the socket
+  TAIL on the top (non-copper) side, not to the island: the gap between the boards is only ~5.5 mm with the lever up.
+  Push a P75 pin into the socket. Its M3 holes are at the MID-EDGES (the pad board's are at the corners), so the two
+  boards' screw heads never stack up between the boards.
+  The pin board hangs under the printed pin carrier (contacts_cad.py) on 4 x M3 x 6 button heads into heat-set inserts.
 
 Plan view from ABOVE for both boards, rear of the machine at the top of the page, so a pad and the pin over it share a label.
 """
@@ -28,12 +32,14 @@ SCORE_W = 0.8           # isolation cut width -> pads ~4.3 mm square, takes ~+/-
 BOARD = 44.0            # board outline, square
 M3_AT = 18.5            # 4 x M3 clearance holes at (+/-M3_AT, +/-M3_AT)
 M3_D = 3.4
-SOCKET_D = 1.3          # R75-2W body is ~1.32 mm: drill 1.3 and press, or 1.35 if it won't go
+SOCKET_D = 1.35         # R75-2W body is ~1.32 mm; 1.35-1.40 is the usual R75 mounting hole. Collar soldered, so 1.35 is fine
 WIRE_D = 1.0            # pad board wire hole (22 AWG silicone)
 WIRE_OFF = 1.35         # wire hole offset from the island centre, towards the island corner
 
-# Pin stroke and height. Change STROKE to what your pin listing says.
-STROKE = 2.65           # P75 full travel, typical listing value
+# Pin stroke and height. MEASURE one pin (free length - fully pushed in) and set STROKE, then run this and contacts_cad.py.
+STROKE = 2.3            # P75-H2: 16.5 mm free, 14.2 mm compressed (Adafruit P75-H2 data). The AliExpress listing gives none
+PIN_TIP = 7.0           # tip below the pin board's copper face, pin free (socket collar on the copper). MEASURE yours:
+                        # the carrier's jack screw takes it up, but contacts_cad.py uses it for the nominal height
 LIFT = 5.0              # cam lift (eccentric 2.5 mm x 2)
 COMPRESS = round(0.65 * STROKE, 2)      # working compression with the lever up
 CLEAR = round(LIFT - COMPRESS, 2)       # gap between tips and pads with the lever down
@@ -58,6 +64,13 @@ LEGEND = [
     ("PE", "Earth bond to cartridge metal (2)", "static: nylon powder"),
     ("--", "Spare (9): drill the pin board, leave empty", ""),
 ]
+
+
+def m3_holes(kind):
+    """pad board: 4 corners. pin board: 4 mid-edges, so screw heads on the two boards never face each other."""
+    if kind == "pad":
+        return [(sx * M3_AT, sy * M3_AT) for sx in (-1, 1) for sy in (-1, 1)]
+    return [(M3_AT, 0.0), (-M3_AT, 0.0), (0.0, M3_AT), (0.0, -M3_AT)]
 
 
 def centre(row, col):
@@ -104,8 +117,7 @@ def dxf():
         h = BOARD / 2
         p = [(-h, -h), (h, -h), (h, h), (-h, h)]
         for i in range(4): line(p[i], p[(i + 1) % 4], f"{name}_OUTLINE", dx)
-        for sx in (-1, 1):
-            for sy in (-1, 1): circle((sx * M3_AT, sy * M3_AT), M3_D / 2, f"{name}_DRILL_M3", dx)
+        for c in m3_holes(name.lower()): circle(c, M3_D / 2, f"{name}_DRILL_3.4_M3", dx)
         for a, b in score_lines(): line(a, b, f"{name}_SCORE_COPPER", dx)
         for r in range(N):
             for c in range(N):
@@ -113,7 +125,7 @@ def dxf():
                 if name == "PAD":
                     circle((x + WIRE_OFF, y + WIRE_OFF), WIRE_D / 2, "PAD_DRILL_1.0_WIRE", dx)
                 else:
-                    circle((x, y), SOCKET_D / 2, "PIN_DRILL_1.3_SOCKET", dx)
+                    circle((x, y), SOCKET_D / 2, "PIN_DRILL_1.35_SOCKET", dx)
                 text((x - 1.6, y - 2.2), MAP[r][c], 0.9, f"{name}_LABEL", dx)
         text((-h, h + 2), f"{name} BOARD - plan from above, rear edge up", 2.0, f"{name}_LABEL", dx)
     out.extend(["0", "ENDSEC", "0", "EOF"])
@@ -146,10 +158,9 @@ def pdf():
         for a, b in (((-h, -h), (h, -h)), ((h, -h), (h, h)), ((h, h), (-h, h)), ((-h, h), (-h, -h))):
             seg(P, a, b, w=0.8)
         for a, b in score_lines(): seg(P, a, b, w=0.3, dash=(2, 1.5), gray=0.45)
-        for sx in (-1, 1):
-            for sy in (-1, 1):
-                c = (sx * M3_AT, sy * M3_AT); circ(P, c, M3_D / 2, w=0.5)
-                seg(P, (c[0] - 2.5, c[1]), (c[0] + 2.5, c[1]), w=0.25); seg(P, (c[0], c[1] - 2.5), (c[0], c[1] + 2.5), w=0.25)
+        for c in m3_holes(kind):
+            circ(P, c, M3_D / 2, w=0.5)
+            seg(P, (c[0] - 2.5, c[1]), (c[0] + 2.5, c[1]), w=0.25); seg(P, (c[0], c[1] - 2.5), (c[0], c[1] + 2.5), w=0.25)
         for r in range(N):
             for c in range(N):
                 x, y = centre(r, c)
@@ -168,8 +179,8 @@ def pdf():
         cap = (["PAD BOARD (on the cartridge, copper UP)", "Score the dashed lines. Drill 1.0 at the circles:",
                 "wire up through, solder on top at the hole."]
                if kind == "pad" else
-               ["PIN BOARD (on the machine, copper DOWN)", "Drill 1.3 at the crosshairs. Socket in from the",
-                "copper side, solder it and the wire to its pad."])
+               ["PIN BOARD (on the machine, copper DOWN)", "Drill 1.35 at the crosshairs. Socket in from the",
+                "copper side, solder its collar; wire to the TAIL on top."])
         for i, s in enumerate(cap):
             tx, ty = P(-h, -h - 6 - i * 3.6)
             text(tx, ty, s, 7 if i == 0 else 6.5)
@@ -191,7 +202,8 @@ def pdf():
         ("Both boards drawn in PLAN FROM ABOVE: the pin over a pad has the same label. The pin board's copper faces down onto the pads.", 8),
         (f"Height: with the lever UP set the pins {COMPRESS} mm compressed (about 2/3 of their {STROKE} mm stroke).", 8),
         (f"Lever DOWN the cartridge drops {LIFT:.0f} mm, leaving the tips {CLEAR} mm clear, so it rolls out touching nothing.", 8),
-        ("Shim the pin board bracket until it's right: lever up, a pin should be pushed in clearly but not bottomed out.", 8),
+        ("Set the height with the carrier's M4 jack screw (contacts_cad.py): lever up, pins pushed in clearly, never bottomed.", 8),
+        ("Lever switch: on the same carrier, pressed by the striker on the tab. It must click OPEN before any pin lets go.", 8),
         ("Before first power: with the lever up, meter every machine-side wire to its cartridge-side wire, and check no two pads short.", 8),
         ("Unload rule: UNLOAD macro first (heaters off, Z motor disabled), THEN lever down. The lever switch also cuts the walls in hardware.", 8),
         ("Do not laser cut FR4: score and snap, Wazer or saw, with a vacuum and a mask (glass dust).", 8),

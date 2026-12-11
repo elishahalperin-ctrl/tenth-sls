@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1560 1284" width="1560" height="1284" font-family="Helvetica, Arial, sans-serif">
+<rect width="100%" height="100%" fill="white"/>
+<text x="30" y="34" font-size="22" font-weight="700" fill="#1d1d1f">Build bin Z drive: how A, the carriage and E go together</text>
+<text x="30" y="58" font-size="14" fill="#5f6368">To scale, drawn 60 mm below home so the gaps show. The carriage never touches A: it hangs under A on two guide rods and slides up and down them.</text>
+<text x="440" y="124" text-anchor="middle" font-size="15" font-weight="700" fill="#1d1d1f">FRONT VIEW, from the front of the machine</text>
+<text x="980" y="124" text-anchor="middle" font-size="15" font-weight="700" fill="#1d1d1f">SIDE VIEW, from the right (front of machine on the left)</text>
+<text x="400" y="924" text-anchor="middle" font-size="15" font-weight="700" fill="#1d1d1f">TOP VIEW of the carriage, with plate A outlined behind it</text>
+<text x="30" y="80" font-size="14" fill="#5f6368">Its two columns go up through A (through the wiper caps) and carry the piston. E clamps the bottom ends of the guide rods, and the motor hangs under E.</text>
+<text x="760" y="980.0" font-size="15" font-weight="700" fill="#1d1d1f">Key</text>
+<rect x="760" y="994.0" width="18" height="14" fill="#4d7fc4" stroke="#1d1d1f" stroke-width="0.6"/>
+<text x="786" y="1006.0" font-size="13" fill="#1d1d1f">Printed (PETG / PETG-CF)</text>
+<rect x="760" y="1018.0" width="18" height="14" fill="#6fa98c" stroke="#1d1d1f" stroke-width="0.6"/>
+<text x="786" y="1030.0" font-size="13" fill="#1d1d1f">FR4 / G10</text>
+<rect x="760" y="1042.0" width="18" height="14" fill="#b9bec7" stroke="#1d1d1f" stroke-width="0.6"/>
+<text x="786" y="1054.0" font-size="13" fill="#1d1d1f">Aluminium</text>
+<rect x="760" y="1066.0" width="18" height="14" fill="#6d7178" stroke="#1d1d1f" stroke-width="0.6"/>
+<text x="786" y="1078.0" font-size="13" fill="#1d1d1f">Steel rod</text>
+<rect x="760" y="1090.0" width="18" height="14" fill="#e1893a" stroke="#1d1d1f" stroke-width="0.6"/>
+<text x="786" y="1102.0" font-size="13" fill="#1d1d1f">TPU / silicone gasket</text>
+<rect x="760" y="1114.0" width="18" height="14" fill="#c9783c" stroke="#1d1d1f" stroke-width="0.6"/>
+<text x="786" y="1126.0" font-size="13" fill="#1d1d1f">Copper contact boards</text>
+<text x="1060" y="980.0" font-size="13" font-weight="700" fill="#1d1d1f">Order of assembly (BUILD.md, section 5):</text>
+<text x="1060" y="1001.0" font-size="13" font-weight="400" fill="#1d1d1f">1  Screw the 2 guide-rod flanges under A, boss down.</text>
+<text x="1060" y="1022.0" font-size="13" font-weight="400" fill="#1d1d1f">2  Push the guide rods up into them; tips seat in A's lower layer.</text>
+<text x="1060" y="1043.0" font-size="13" font-weight="400" fill="#1d1d1f">3  Fit the LM8UUs and the brass nut into the carriage.</text>
+<text x="1060" y="1064.0" font-size="13" font-weight="400" fill="#1d1d1f">4  Slide the carriage onto the guide rods from below.</text>
+<text x="1060" y="1085.0" font-size="13" font-weight="400" fill="#1d1d1f">5  Slide E onto the rod bottoms, flush, and tighten.</text>
+<text x="1060" y="1106.0" font-size="13" font-weight="400" fill="#1d1d1f">6  Thread the screw up into the nut; bolt the motor under E.</text>
+<text x="1060" y="1127.0" font-size="13" font-weight="400" fill="#1d1d1f">7  Wiper caps under A, then the columns down through A into the clamps.</text>
+<rect x="338.4" y="179.4" width="6.3" height="285.4" fill="#b9bec7" fill-opacity="0.55" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="312.9" y="166.7" width="31.8" height="12.7" fill="#b9bec7" fill-opacity="0.55" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="276.9" y="150.8" width="67.8" height="12.7" fill="#d9dde3" fill-opacity="0.6" stroke="#1d1d1f" stroke-width="0.6" stroke-dasharray="3 2"/>
+<rect x="323.8" y="166.7" width="10.0" height="321.3" fill="#6d7178" fill-opacity="0.5" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="535.2" y="179.4" width="6.3" height="285.4" fill="#b9bec7" fill-opacity="0.55" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="535.2" y="166.7" width="31.8" height="12.7" fill="#b9bec7" fill-opacity="0.55" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="535.2" y="150.8" width="67.8" height="12.7" fill="#d9dde3" fill-opacity="0.6" stroke="#1d1d1f" stroke-width="0.6" stroke-dasharray="3 2"/>
+<rect x="546.2" y="166.7" width="10.0" height="321.3" fill="#6d7178" fill-opacity="0.5" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="338.4" y="464.8" width="203.2" height="3.2" fill="#e1893a" fill-opacity="0.7" stroke="#1d1d1f" stroke-width="0.5"/>
+<rect x="351.1" y="305.9" width="177.8" height="6.0" fill="#6fa98c" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<rect x="351.1" y="283.5" width="177.8" height="22.4" fill="#d9dde3" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.5"/>
+<rect x="351.1" y="270.8" width="177.8" height="12.7" fill="#b9bec7" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<rect x="382.0" y="311.9" width="16.0" height="344.4" fill="#6d7178" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="358.0" y="311.9" width="64.0" height="10.0" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="371.0" y="321.9" width="38.0" height="18.0" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="360.0" y="480.0" width="60.0" height="12.0" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="482.0" y="311.9" width="16.0" height="344.4" fill="#6d7178" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="458.0" y="311.9" width="64.0" height="10.0" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="471.0" y="321.9" width="38.0" height="18.0" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="460.0" y="480.0" width="60.0" height="12.0" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="315.0" y="468.0" width="250.0" height="12.0" fill="#6fa98c" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<rect x="408.0" y="480.0" width="64.0" height="10.0" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="421.0" y="490.0" width="38.0" height="18.0" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="432.0" y="476.0" width="16.0" height="339.6" fill="none" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.6" stroke-dasharray="4 3"/>
+<rect x="397.7" y="815.6" width="84.6" height="68.0" fill="#3a3a3a" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<rect x="364.0" y="791.6" width="152.0" height="24.0" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<rect x="432.0" y="489.6" width="16.0" height="326.0" fill="#a07a3a" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="390.0" y="630.2" width="100.0" height="16.0" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<rect x="412.0" y="630.2" width="56.0" height="48.0" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<rect x="372.0" y="616.2" width="36.0" height="44.0" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<rect x="472.0" y="616.2" width="36.0" height="44.0" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<rect x="418.0" y="678.2" width="44.0" height="7.0" fill="#b08d3c" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<rect x="448.0" y="630.2" width="36.0" height="16.0" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.5"/>
+<rect x="430.0" y="480.0" width="68.0" height="8.0" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.5"/>
+<rect x="430.0" y="488.0" width="68.0" height="20.0" fill="#4d7fc4" fill-opacity="0.7" stroke="#1d1d1f" stroke-width="0.5"/>
+<path d="M440.0 276.8 L296.0 276.8 L290.0 276.8" fill="none" stroke="#8a8f98" stroke-width="0.8"/>
+<circle cx="440.0" cy="276.8" r="2" fill="#1d1d1f"/>
+<text x="286.0" y="280.8" text-anchor="end" font-size="12.5" fill="#1d1d1f">Piston top (flush with the deck at home)</text>
+<path d="M342.0 280.0 L296.0 299.8 L290.0 299.8" fill="none" stroke="#8a8f98" stroke-width="0.8"/>
+<circle cx="342.0" cy="280.0" r="2" fill="#1d1d1f"/>
+<text x="286.0" y="303.8" text-anchor="end" font-size="12.5" fill="#1d1d1f">Bin walls (context)</text>
+<path d="M440.0 308.9 L296.0 322.8 L290.0 322.8" fill="none" stroke="#8a8f98" stroke-width="0.8"/>
+<circle cx="440.0" cy="308.9" r="2" fill="#1d1d1f"/>
+<text x="286.0" y="326.8" text-anchor="end" font-size="12.5" fill="#1d1d1f">C  Piston base, on 2 flanges</text>
+<path d="M390.0 360.0 L296.0 360.0 L290.0 360.0" fill="none" stroke="#8a8f98" stroke-width="0.8"/>
+<circle cx="390.0" cy="360.0" r="2" fill="#1d1d1f"/>
+<text x="286.0" y="364.0" text-anchor="end" font-size="12.5" fill="#1d1d1f">2 columns, 172.2 mm, at x = ±25</text>
+<path d="M360.0 474.0 L296.0 474.0 L290.0 474.0" fill="none" stroke="#8a8f98" stroke-width="0.8"/>
+<circle cx="360.0" cy="474.0" r="2" fill="#1d1d1f"/>
+<text x="286.0" y="478.0" text-anchor="end" font-size="12.5" fill="#1d1d1f">A  Bottom plate = bin floor</text>
+<path d="M390.0 486.0 L296.0 497.0 L290.0 497.0" fill="none" stroke="#8a8f98" stroke-width="0.8"/>
+<circle cx="390.0" cy="486.0" r="2" fill="#1d1d1f"/>
+<text x="286.0" y="501.0" text-anchor="end" font-size="12.5" fill="#1d1d1f">Wiper caps: columns pass A here</text>
+<path d="M440.0 500.0 L296.0 520.0 L290.0 520.0" fill="none" stroke="#8a8f98" stroke-width="0.8"/>
+<circle cx="440.0" cy="500.0" r="2" fill="#1d1d1f"/>
+<text x="286.0" y="524.0" text-anchor="end" font-size="12.5" fill="#1d1d1f">2 guide-rod flanges, screwed under A</text>
+<path d="M372.0 638.2 L296.0 638.2 L290.0 638.2" fill="none" stroke="#8a8f98" stroke-width="0.8"/>
+<circle cx="372.0" cy="638.2" r="2" fill="#1d1d1f"/>
+<text x="286.0" y="642.2" text-anchor="end" font-size="12.5" fill="#1d1d1f">Carriage: column clamps grip the columns</text>
+<path d="M440.0 682.2 L296.0 682.2 L290.0 682.2" fill="none" stroke="#8a8f98" stroke-width="0.8"/>
+<circle cx="440.0" cy="682.2" r="2" fill="#1d1d1f"/>
+<text x="286.0" y="686.2" text-anchor="end" font-size="12.5" fill="#1d1d1f">Brass TR8 nut, bolted under the carriage</text>
+<path d="M440.0 700.0 L296.0 705.2 L290.0 705.2" fill="none" stroke="#8a8f98" stroke-width="0.8"/>
+<circle cx="440.0" cy="700.0" r="2" fill="#1d1d1f"/>
+<text x="286.0" y="709.2" text-anchor="end" font-size="12.5" fill="#1d1d1f">Lead screw (guide rods hidden behind it)</text>
+<path d="M380.0 803.6 L296.0 803.6 L290.0 803.6" fill="none" stroke="#8a8f98" stroke-width="0.8"/>
+<circle cx="380.0" cy="803.6" r="2" fill="#1d1d1f"/>
+<text x="286.0" y="807.6" text-anchor="end" font-size="12.5" fill="#1d1d1f">E  Motor plate: grips the rod bottoms</text>
+<path d="M410.0 849.6 L296.0 849.6 L290.0 849.6" fill="none" stroke="#8a8f98" stroke-width="0.8"/>
+<circle cx="410.0" cy="849.6" r="2" fill="#1d1d1f"/>
+<text x="286.0" y="853.6" text-anchor="end" font-size="12.5" fill="#1d1d1f">Prusa Z motor, 4 x M3 x 12 into it</text>
+<rect x="828.4" y="179.4" width="6.3" height="285.4" fill="#b9bec7" fill-opacity="0.55" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="777.5" y="166.7" width="57.2" height="12.7" fill="#b9bec7" fill-opacity="0.55" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="741.5" y="150.8" width="93.2" height="12.7" fill="#d9dde3" fill-opacity="0.6" stroke="#1d1d1f" stroke-width="0.6" stroke-dasharray="3 2"/>
+<rect x="813.8" y="166.7" width="10.0" height="321.3" fill="#6d7178" fill-opacity="0.5" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="1025.2" y="179.4" width="6.3" height="285.4" fill="#b9bec7" fill-opacity="0.55" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="1025.2" y="166.7" width="57.2" height="12.7" fill="#b9bec7" fill-opacity="0.55" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="1025.2" y="150.8" width="93.2" height="12.7" fill="#d9dde3" fill-opacity="0.6" stroke="#1d1d1f" stroke-width="0.6" stroke-dasharray="3 2"/>
+<rect x="1036.2" y="166.7" width="10.0" height="321.3" fill="#6d7178" fill-opacity="0.5" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="828.4" y="464.8" width="203.2" height="3.2" fill="#e1893a" fill-opacity="0.7" stroke="#1d1d1f" stroke-width="0.5"/>
+<rect x="841.1" y="305.9" width="177.8" height="6.0" fill="#6fa98c" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<rect x="841.1" y="283.5" width="177.8" height="22.4" fill="#d9dde3" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.5"/>
+<rect x="841.1" y="270.8" width="177.8" height="12.7" fill="#b9bec7" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<rect x="922.0" y="311.9" width="16.0" height="344.4" fill="#6d7178" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="898.0" y="311.9" width="64.0" height="10.0" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="911.0" y="321.9" width="38.0" height="18.0" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="900.0" y="480.0" width="60.0" height="12.0" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="803.0" y="468.0" width="254.0" height="12.0" fill="#6fa98c" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<rect x="814.0" y="480.0" width="64.0" height="10.0" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="827.0" y="490.0" width="38.0" height="18.0" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="838.0" y="476.0" width="16.0" height="339.6" fill="#6d7178" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="982.0" y="480.0" width="64.0" height="10.0" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="995.0" y="490.0" width="38.0" height="18.0" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="1006.0" y="476.0" width="16.0" height="339.6" fill="#6d7178" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="887.7" y="815.6" width="84.6" height="68.0" fill="#3a3a3a" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<rect x="820.0" y="791.6" width="220.0" height="24.0" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<rect x="1040.0" y="791.6" width="148.0" height="12.0" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<rect x="1010.0" y="803.6" width="178.0" height="28.0" fill="#4d7fc4" fill-opacity="0.6" stroke="#1d1d1f" stroke-width="0.8"/>
+<rect x="1094.0" y="788.4" width="88.0" height="3.2" fill="#c9783c" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<rect x="1094.0" y="774.2" width="88.0" height="3.2" fill="#c9783c" fill-opacity="0.5" stroke="#1d1d1f" stroke-width="0.8" stroke-dasharray="3 2"/>
+<rect x="922.0" y="489.6" width="16.0" height="326.0" fill="#a07a3a" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.6"/>
+<rect x="846.0" y="630.2" width="168.0" height="16.0" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<rect x="902.0" y="630.2" width="56.0" height="48.0" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<rect x="822.0" y="630.2" width="48.0" height="48.0" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<rect x="831.0" y="630.2" width="30.0" height="48.0" fill="#b9bec7" fill-opacity="0.8" stroke="#1d1d1f" stroke-width="0.4"/>
+<rect x="990.0" y="630.2" width="48.0" height="48.0" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<rect x="999.0" y="630.2" width="30.0" height="48.0" fill="#b9bec7" fill-opacity="0.8" stroke="#1d1d1f" stroke-width="0.4"/>
+<rect x="908.0" y="678.2" width="44.0" height="7.0" fill="#b08d3c" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<rect x="880.0" y="480.0" width="20.0" height="28.0" fill="#4d7fc4" fill-opacity="0.7" stroke="#1d1d1f" stroke-width="0.5"/>
+<path d="M930.0 400.0 L1224.0 400.0 L1230.0 400.0" fill="none" stroke="#8a8f98" stroke-width="0.8"/>
+<circle cx="930.0" cy="400.0" r="2" fill="#1d1d1f"/>
+<text x="1234.0" y="404.0" text-anchor="start" font-size="12.5" fill="#1d1d1f">Columns (one behind the other here)</text>
+<path d="M1057.0 474.0 L1224.0 474.0 L1230.0 474.0" fill="none" stroke="#8a8f98" stroke-width="0.8"/>
+<circle cx="1057.0" cy="474.0" r="2" fill="#1d1d1f"/>
+<text x="1234.0" y="478.0" text-anchor="start" font-size="12.5" fill="#1d1d1f">A  Bottom plate</text>
+<path d="M1014.0 498.0 L1224.0 498.0 L1230.0 498.0" fill="none" stroke="#8a8f98" stroke-width="0.8"/>
+<circle cx="1014.0" cy="498.0" r="2" fill="#1d1d1f"/>
+<text x="1234.0" y="502.0" text-anchor="start" font-size="12.5" fill="#1d1d1f">Guide-rod flanges hold the rod tops under A</text>
+<path d="M1014.0 570.0 L1224.0 570.0 L1230.0 570.0" fill="none" stroke="#8a8f98" stroke-width="0.8"/>
+<circle cx="1014.0" cy="570.0" r="2" fill="#1d1d1f"/>
+<text x="1234.0" y="574.0" text-anchor="start" font-size="12.5" fill="#1d1d1f">2 guide rods, 169.8 mm, at y = ±42 (front and back)</text>
+<path d="M1038.0 654.2 L1224.0 654.2 L1230.0 654.2" fill="none" stroke="#8a8f98" stroke-width="0.8"/>
+<circle cx="1038.0" cy="654.2" r="2" fill="#1d1d1f"/>
+<text x="1234.0" y="658.2" text-anchor="start" font-size="12.5" fill="#1d1d1f">LM8UU bearings in the carriage bosses ride the rods</text>
+<path d="M930.0 670.2 L1224.0 677.2 L1230.0 677.2" fill="none" stroke="#8a8f98" stroke-width="0.8"/>
+<circle cx="930.0" cy="670.2" r="2" fill="#1d1d1f"/>
+<text x="1234.0" y="681.2" text-anchor="start" font-size="12.5" fill="#1d1d1f">Carriage hub over the brass nut</text>
+<path d="M930.0 700.0 L1224.0 700.2 L1230.0 700.2" fill="none" stroke="#8a8f98" stroke-width="0.8"/>
+<circle cx="930.0" cy="700.0" r="2" fill="#1d1d1f"/>
+<text x="1234.0" y="704.2" text-anchor="start" font-size="12.5" fill="#1d1d1f">Lead screw between the rods</text>
+<path d="M1130.0 775.6 L1224.0 775.6 L1230.0 775.6" fill="none" stroke="#8a8f98" stroke-width="0.8"/>
+<circle cx="1130.0" cy="775.6" r="2" fill="#1d1d1f"/>
+<text x="1234.0" y="779.6" text-anchor="start" font-size="12.5" fill="#1d1d1f">Pin board on the machine (dashed)</text>
+<path d="M1130.0 789.6 L1224.0 798.6 L1230.0 798.6" fill="none" stroke="#8a8f98" stroke-width="0.8"/>
+<circle cx="1130.0" cy="789.6" r="2" fill="#1d1d1f"/>
+<text x="1234.0" y="802.6" text-anchor="start" font-size="12.5" fill="#1d1d1f">Pad board on the rear tab (spring contacts)</text>
+<path d="M1040.0 797.6 L1224.0 821.6 L1230.0 821.6" fill="none" stroke="#8a8f98" stroke-width="0.8"/>
+<circle cx="1040.0" cy="797.6" r="2" fill="#1d1d1f"/>
+<text x="1234.0" y="825.6" text-anchor="start" font-size="12.5" fill="#1d1d1f">E  Motor plate clamps the rod bottoms</text>
+<rect x="262.5" y="964.3" width="275.0" height="279.4" fill="#6fa98c" fill-opacity="0.35" stroke="#1d1d1f" stroke-width="0.8"/>
+<rect x="345.0" y="1079.8" width="110.0" height="48.4" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<rect x="373.6" y="1011.6" width="52.8" height="184.8" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<circle cx="400.0" cy="1104.0" r="30.8" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<circle cx="400.0" cy="1196.4" r="26.4" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<circle cx="400.0" cy="1196.4" r="8.8" fill="#6d7178" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<circle cx="345.0" cy="1104.0" r="19.8" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<circle cx="345.0" cy="1104.0" r="8.8" fill="#6d7178" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<circle cx="400.0" cy="1011.6" r="26.4" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<circle cx="400.0" cy="1011.6" r="8.8" fill="#6d7178" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<circle cx="455.0" cy="1104.0" r="19.8" fill="#4d7fc4" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<circle cx="455.0" cy="1104.0" r="8.8" fill="#6d7178" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<circle cx="400.0" cy="1104.0" r="8.8" fill="#a07a3a" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<circle cx="277.6" cy="1226.4" r="6.1" fill="white" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<circle cx="277.6" cy="981.6" r="6.1" fill="white" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<circle cx="522.4" cy="1226.4" r="6.1" fill="white" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<circle cx="522.4" cy="981.6" r="6.1" fill="white" fill-opacity="1.0" stroke="#1d1d1f" stroke-width="0.8"/>
+<path d="M400.0 1011.6 L565.0 950.0" stroke="#8a8f98" stroke-width="0.8" fill="none"/>
+<circle cx="400.0" cy="1011.6" r="2" fill="#1d1d1f"/>
+<text x="569.0" y="954.0" text-anchor="start" font-size="12.5" fill="#1d1d1f">Guide rod (rear): A to E, carriage slides on it</text>
+<path d="M400.0 1196.4 L565.0 1258.0" stroke="#8a8f98" stroke-width="0.8" fill="none"/>
+<circle cx="400.0" cy="1196.4" r="2" fill="#1d1d1f"/>
+<text x="569.0" y="1262.0" text-anchor="start" font-size="12.5" fill="#1d1d1f">Guide rod (front)</text>
+<path d="M455.0 1104.0 L565.0 1060.0" stroke="#8a8f98" stroke-width="0.8" fill="none"/>
+<circle cx="455.0" cy="1104.0" r="2" fill="#1d1d1f"/>
+<text x="569.0" y="1064.0" text-anchor="start" font-size="12.5" fill="#1d1d1f">Column: up through A to the piston</text>
+<path d="M400.0 1104.0 L565.0 1159.0" stroke="#8a8f98" stroke-width="0.8" fill="none"/>
+<circle cx="400.0" cy="1104.0" r="2" fill="#1d1d1f"/>
+<text x="569.0" y="1163.0" text-anchor="start" font-size="12.5" fill="#1d1d1f">Lead screw: turns in the nut, stops 4.8 mm under A</text>
+<path d="M277.6 1226.4 L235.0 1236.0" stroke="#8a8f98" stroke-width="0.8" fill="none"/>
+<circle cx="277.6" cy="1226.4" r="2" fill="#1d1d1f"/>
+<text x="231.0" y="1240.0" text-anchor="end" font-size="12.5" fill="#1d1d1f">Tie rods hold the walls,</text>
+<path d="M277.6 1226.4 L235.0 1253.6" stroke="#8a8f98" stroke-width="0.8" fill="none"/>
+<circle cx="277.6" cy="1226.4" r="2" fill="#1d1d1f"/>
+<text x="231.0" y="1257.6" text-anchor="end" font-size="12.5" fill="#1d1d1f">not the drive</text>
+</svg>
